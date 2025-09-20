@@ -6,10 +6,10 @@ export default function ColorChangerApp() {
 
   return (
     <View style={[styles.container, { backgroundColor: bgColor }]}>
-          <Text style={styles.title}>Color Changer</Text>
+          <Text style={styles.title}>Color Changer App</Text>
       <Button title="White" onPress={() => setBgColor('white')} />
       <View style={{ height: 10 }} />  
-      <Button title="Light Blue" onPress={() => setBgColor('lightblue')} />
+      <Button title="Blue" onPress={() => setBgColor('lightblue')} />
       <View style={{ height: 10 }} /> 
       <Button title="Light Green" onPress={() => setBgColor('lightgreen')} />
     </View>
