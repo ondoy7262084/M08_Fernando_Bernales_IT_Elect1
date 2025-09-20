@@ -3,7 +3,7 @@ import { View, Text, FlatList, TextInput, TouchableOpacity, StyleSheet } from "r
 
 export default function CommentSection() {
   const [comments, setComments] = useState([
-    { id: "1", text: "Maayong gabie" },
+    { id: "1", text: "Maayong Buntag" },
     { id: "2", text: "Kung ako nalang diay?" },
   ]);
   const [newComment, setNewComment] = useState("");
