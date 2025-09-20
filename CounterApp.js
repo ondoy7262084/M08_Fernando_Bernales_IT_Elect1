@@ -11,10 +11,10 @@ export default function CounterApp() {
       <Text style={styles.counter}>{count}</Text>
 
       <View style={{ marginVertical: 5 }}>
-        <Button title="Increase" onPress={() => setCount(count + 1)} />
+        <Button title="Add" onPress={() => setCount(count + 1)} />
       </View>
       <View style={{ marginVertical: 5 }}>
-        <Button title="Decrease" onPress={() => setCount(count - 1)} />
+        <Button title="Minus" onPress={() => setCount(count - 1)} />
       </View>
     </View>
   );
